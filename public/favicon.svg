@@ -1,0 +1,17 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <rect width="200" height="200" rx="38" fill="#F5EAD5"></rect>
+
+  <!-- Graduation cap -->
+  <path d="M100 38L25 75L100 112L175 75L100 38Z" fill="#17243A"></path>
+  <path d="M55 91V117C55 130 75 143 100 143C125 143 145 130 145 117V91L100 113L55 91Z" fill="#800020"></path>
+
+  <!-- Book -->
+  <path d="M48 145C66 137 84 140 100 151V171C82 160 64 158 48 166V145Z" fill="#17243A"></path>
+  <path d="M152 145C134 137 116 140 100 151V171C118 160 136 158 152 166V145Z" fill="#800020"></path>
+  <path d="M100 151V171" stroke="#F5EAD5" stroke-width="3"></path>
+
+  <!-- Tassel -->
+  <path d="M174 76V111" stroke="#800020" stroke-width="4" stroke-linecap="round"></path>
+  <circle cx="174" cy="116" r="6" fill="#800020"></circle>
+</svg>
